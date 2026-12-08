@@ -19,7 +19,7 @@ Aqui você encontrará modelos prontos de mensagens para facilitar o contato com
  [Advertências](#advertencia) <br>
  [Confirmações](#confirmacoes) <br>
  [Provas e Reuniões](#provas-e-reunioes)
-
+ [Parabenizações] (#parabenizacao)
 
 ---
 
@@ -45,12 +45,19 @@ Preciso falar com alguns alunos.
 Os seguintes alunos — [XXXXXXXX] — poderiam, por favor, entrar em contato comigo o quanto antes? 
 Obrigada! 
 ```
+
+#### 4. Atividades de Casa
+```text
+Não se esqueçam do dever de casa! 📚✏️
+Façam com atenção e tragam tudo pronto para a próxima aula. Até lá! 😊
+```
+
 ---
 
 <a id ="confirmacoes"></a>
 
 ## Confirmações
-#### 4. Remarcação de Aula 🗓️
+#### 5. Remarcação de Aula 🗓️
 ```text
 Olá! 
 Gostaria de saber qual dos seguintes horários da sexta-feira você prefere para reagendarmos nossa aula.
@@ -59,7 +66,7 @@ Opções:
 -13:00 às 14:00
 -14:00 às 15:00
 ```
-#### 5. Segunda Chamada ou RCP🗒️🖊️
+#### 6. Segunda Chamada ou RCP🗒️🖊️
 ```text
 Olá! 
 Gostaria de saber qual dos seguintes horários da sexta-feira você prefere para reagendarmos sua prova.
@@ -74,14 +81,14 @@ Opções:
 <a id ="provas-e-reunioes"></a>
 
 ## Provas e Reuniões
-#### 6. Aviso de Prova 📚✏️
+#### 7. Aviso de Prova 📚✏️
 ```text
 Olá, pessoal! 
 Passando só para avisar que teremos a prova na próxima aula. 📝
 Estudem pela revisão. Boa sorte!!
 ```
 
-#### 7. Aviso de Reunião
+#### 8. Aviso de Reunião
 
 ```text
 Olá, pessoal! 
@@ -89,7 +96,7 @@ Passando para avisar que a reunião dos responsáveis será [data], às [horári
 Não se esqueçam de avisar seus responsáveis!
 ```
 
-### 8. Comportamento em sala
+### 9. Comportamento em sala
 #### Adapte o texto a seguir.
 ```text
 Olá, responsável!
@@ -108,3 +115,19 @@ Segunda-chamada:
 Observações:
 ```
 
+<a id ="parabenizacao"></a>
+## Parabenizações
+#### 10. Aprovação de Módulo 🎉
+```text
+Parabéns a todos! Vocês passaram de módulo! 👏🎉
+Todo o esforço, dedicação e consistência valeram a pena, pessoal. 
+Continuem assim para aprenderem cada vez mais e finalmente ganharem o seu certificado!! 🚀
+```
+
+#### 11. Conclusão do Curso 🏆🎓 
+```text
+Parabéns a todos! Vocês concluíram o curso com sucesso! 👏🎉
+Foi muito bom fazer parte dessa jornada com vocês.
+Agora é hora de colocarem a "m"ão na massa" e fazer as coisas acontecerem!
+Desejo a todos muito sucesso em suas carreiras!! 🚀
+```
