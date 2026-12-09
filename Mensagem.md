@@ -46,9 +46,9 @@ Os seguintes alunos — [XXXXXXXX] — poderiam, por favor, entrar em contato co
 Obrigada! 
 ```
 
-#### 4. Atividades de Casa
+#### 4. Atividades de Casa✏️
 ```text
-Não se esqueçam do dever de casa! 📚✏️
+Não se esqueçam do dever de casa [descrição da tarefa]! 📚✏️
 Façam com atenção e tragam tudo pronto para a próxima aula. Até lá! 😊
 ```
 
@@ -88,7 +88,7 @@ Passando só para avisar que teremos a prova na próxima aula. 📝
 Estudem pela revisão. Boa sorte!!
 ```
 
-#### 8. Aviso de Reunião
+#### 8. Aviso de Reunião 📅🧑🏻‍🏫
 
 ```text
 Olá, pessoal! 
@@ -96,7 +96,7 @@ Passando para avisar que a reunião dos responsáveis será [data], às [horári
 Não se esqueçam de avisar seus responsáveis!
 ```
 
-### 9. Comportamento em sala
+### 9. Comportamento em sala🧑🏻‍🏫📚✏️
 #### Adapte o texto a seguir.
 ```text
 Olá, responsável!
@@ -114,7 +114,7 @@ Recuperação:
 Segunda-chamada:
 Observações:
 ```
-
+---
 <a id ="parabenizacao"></a>
 ## Parabenizações
 #### 10. Aprovação de Módulo 🎉
